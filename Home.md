@@ -8,7 +8,7 @@ Bike model: [Honda 2005/2006 VTX1300](https://www.ebay.com/i/401467508743?chn=ps
 
 ***Top speed: [154mph](https://www.topspeed.com/motorcycles/motorcycle-reviews/yamaha/2006-yamaha-yzf-r6-ar3137.html)
 
-***Torque: [59.4 N*m @ 11,500rpm](https://runthacity.com/yzf-r6-03-05/)
+Torque: [70.63-77.4 ft*lb @ ~3000 RPM](https://en.wikipedia.org/wiki/Honda_VTX_Series#VTX1300)
 
 ***[121 horsepower (88.3kW) @ 120,000rpm](https://runthacity.com/yzf-r6-03-05/)
 
