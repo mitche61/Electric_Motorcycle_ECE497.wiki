@@ -22,11 +22,11 @@ Bike model: [Honda 2005/2006 VTX1300](https://www.ebay.com/i/401467508743?chn=ps
 
 Equivalent Inertial Mass (EMI): 440kg from EPA test parameters Excel sheet
 
-Force Coefficient A: 29.66nt
+Force Coefficient A: [29.66nt](https://www.ecfr.gov/cgi-bin/text-idx?SID=d6c28c7ae07f08ab03a0e524e3de8036&node=40:19.0.1.1.2.6&rgn=div6#se40.21.86_1529_698)
 
-Force Coefficient C: 0.0317nt/(km/hr)^2
+Force Coefficient C: [0.0317nt/(km/hr)^2](https://www.ecfr.gov/cgi-bin/text-idx?SID=d6c28c7ae07f08ab03a0e524e3de8036&node=40:19.0.1.1.2.6&rgn=div6#se40.21.86_1529_698)
 
-70 to 60 km/hr coastdown calibration time: 7.3-7.7 seconds
+70 to 60 km/hr coastdown calibration time: [7.3-7.7 seconds](https://www.ecfr.gov/cgi-bin/text-idx?SID=d6c28c7ae07f08ab03a0e524e3de8036&node=40:19.0.1.1.2.6&rgn=div6#se40.21.86_1529_698)
 
 ***Frame type: aluminum twin spar
 
