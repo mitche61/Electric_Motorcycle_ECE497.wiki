@@ -12,7 +12,7 @@ Torque: [70.63-77.4 ft*lb @ ~3000 RPM](https://en.wikipedia.org/wiki/Honda_VTX_S
 
 Horsepower: [56.73-60.3 hp (42.3-44.97 kW) @5,000 RPM](https://en.wikipedia.org/wiki/Honda_VTX_Series#VTX1300)
 
-***0-60 mph: [2.8 seconds](https://runthacity.com/yzf-r6-03-05/)
+0-60 mph time: [5.8 seconds](http://motoprofi.com/motospecspictures/honda/vtx_1300_s-2003.html)
 
 
 ***
