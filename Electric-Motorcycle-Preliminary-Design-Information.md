@@ -12,10 +12,6 @@ Horsepower: [56.73-60.3 hp (42.3-44.97 kW) @5,000 RPM](https://en.wikipedia.org/
 
 0-60 mph time: [5.8 seconds](http://motoprofi.com/motospecspictures/honda/vtx_1300_s-2003.html)
 
-
-***
-
-
 Dry weight: [669 lbs](https://bikez.com/motorcycles/honda_vtx_1300_r_2005.php) (curb weight minus gas)
 
 Equivalent Inertial Mass (EMI): 440kg from EPA test parameters Excel sheet
