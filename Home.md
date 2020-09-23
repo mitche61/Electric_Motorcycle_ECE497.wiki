@@ -2,7 +2,7 @@ Welcome to the Electric_Motorcycle_ECE497 wiki!
 
 # **Chassis Selection and Specs**
 
-Bike model: Honda 2005/2006 VTX1300 [https://www.ebay.com/i/401467508743?chn=ps&norover=1&mkevt=1&mkrid=711-117182-37290-0&mkcid=2&itemid=401467508743&targetid=935431405413&device=c&mktype=pla&googleloc=9015640&poi=&campaignid=10876471603&mkgroupid=107964302620&rlsatarget=pla-935431405413&abcId=9300401&merchantid=131375965&gclid=CjwKCAjw5Kv7BRBSEiwAXGDElSp6F2Pi2XxCoCD6zsHZzvT8MoBsnSQkiNzMjdP0DapeDkD9mu7h4BoCgzsQAvD_BwE)]
+Bike model: [Honda 2005/2006 VTX1300](https://www.ebay.com/i/401467508743?chn=ps&norover=1&mkevt=1&mkrid=711-117182-37290-0&mkcid=2&itemid=401467508743&targetid=935431405413&device=c&mktype=pla&googleloc=9015640&poi=&campaignid=10876471603&mkgroupid=107964302620&rlsatarget=pla-935431405413&abcId=9300401&merchantid=131375965&gclid=CjwKCAjw5Kv7BRBSEiwAXGDElSp6F2Pi2XxCoCD6zsHZzvT8MoBsnSQkiNzMjdP0DapeDkD9mu7h4BoCgzsQAvD_BwE)
 
 ## ICE Specifications (Power, Torque, Acceleration, Top Speed)
 
@@ -26,4 +26,4 @@ Frame type: aluminum twin spar
 
 Mass of the rider: Estimated 175 lbs -> 80kg; [Max weight of rider on bike: 363 lbs](https://www.topspeed.com/motorcycles/motorcycle-reviews/yamaha/2006-yamaha-yzf-r6-ar3137.html#:~:text=Bore%20and%20stroke%20is%2074.0,and%20is%20priced%20at%20%249000.)
 
-Chassis price: [$179 from Ebay, pickup in Huron, OH](https://www.ebay.com/i/401467508743?chn=ps&norover=1&mkevt=1&mkrid=711-117182-37290-0&mkcid=2&itemid=401467508743&targetid=935431405413&device=c&mktype=pla&googleloc=9015640&poi=&campaignid=10876471603&mkgroupid=107964302620&rlsatarget=pla-935431405413&abcId=9300401&merchantid=131375965&gclid=CjwKCAjw5Kv7BRBSEiwAXGDElSp6F2Pi2XxCoCD6zsHZzvT8MoBsnSQkiNzMjdP0DapeDkD9mu7h4BoCgzsQAvD_BwE)
+Chassis price: ($179 from Ebay, pickup in Huron, OH)[https://www.ebay.com/i/401467508743?chn=ps&norover=1&mkevt=1&mkrid=711-117182-37290-0&mkcid=2&itemid=401467508743&targetid=935431405413&device=c&mktype=pla&googleloc=9015640&poi=&campaignid=10876471603&mkgroupid=107964302620&rlsatarget=pla-935431405413&abcId=9300401&merchantid=131375965&gclid=CjwKCAjw5Kv7BRBSEiwAXGDElSp6F2Pi2XxCoCD6zsHZzvT8MoBsnSQkiNzMjdP0DapeDkD9mu7h4BoCgzsQAvD_BwE]
