@@ -6,7 +6,7 @@ Bike model: [Honda 2005/2006 VTX1300](https://www.ebay.com/i/401467508743?chn=ps
 
 ## ICE Specifications (Power, Torque, Acceleration, Top Speed)
 
-***Top speed: [154mph](https://www.topspeed.com/motorcycles/motorcycle-reviews/yamaha/2006-yamaha-yzf-r6-ar3137.html)
+Top speed: [190km/hr](https://www.youtube.com/watch?v=N1QPzHHrvHQ&ab_channel=rpierzchalski)
 
 Torque: [70.63-77.4 ft*lb @ ~3000 RPM](https://en.wikipedia.org/wiki/Honda_VTX_Series#VTX1300)
 
