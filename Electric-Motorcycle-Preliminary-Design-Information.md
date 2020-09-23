@@ -2,8 +2,6 @@
 
 Bike model: [Honda 2005/2006 VTX1300](https://www.ebay.com/i/401467508743?chn=ps&norover=1&mkevt=1&mkrid=711-117182-37290-0&mkcid=2&itemid=401467508743&targetid=935431405413&device=c&mktype=pla&googleloc=9015640&poi=&campaignid=10876471603&mkgroupid=107964302620&rlsatarget=pla-935431405413&abcId=9300401&merchantid=131375965&gclid=CjwKCAjw5Kv7BRBSEiwAXGDElSp6F2Pi2XxCoCD6zsHZzvT8MoBsnSQkiNzMjdP0DapeDkD9mu7h4BoCgzsQAvD_BwE)
 
-## ICE Specifications (Power, Torque, Acceleration, Top Speed)
-
 Top speed: [190km/hr](https://www.youtube.com/watch?v=N1QPzHHrvHQ&ab_channel=rpierzchalski)
 
 Torque: [70.63-77.4 ft*lb @ ~3000 RPM](https://en.wikipedia.org/wiki/Honda_VTX_Series#VTX1300)
