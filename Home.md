@@ -18,7 +18,7 @@ Bike model: [Honda 2005/2006 VTX1300](https://www.ebay.com/i/401467508743?chn=ps
 ***
 
 
-***Dry weight: [388-392 lbs](https://runthacity.com/yzf-r6-03-05/) (curb weight minus gas)
+***Dry weight: [3669 lbs](https://bikez.com/motorcycles/honda_vtx_1300_r_2005.php) (curb weight minus gas)
 
 Equivalent Inertial Mass (EMI): 440kg from EPA test parameters Excel sheet
 
