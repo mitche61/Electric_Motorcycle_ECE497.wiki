@@ -20,7 +20,13 @@ Bike model: [Honda 2005/2006 VTX1300](https://www.ebay.com/i/401467508743?chn=ps
 
 ***Dry weight: [388-392 lbs](https://runthacity.com/yzf-r6-03-05/) (curb weight minus gas)
 
-Equivalent Inertial Mass (EMI): 440 from EPA test parameters Excel sheet
+Equivalent Inertial Mass (EMI): 440kg from EPA test parameters Excel sheet
+
+Force Coefficient A: 29.66nt
+
+Force Coefficient C: 0.0317nt/(km/hr)^2
+
+70 to 60 km/hr coastdown calibration time: 7.3-7.7 seconds
 
 ***Frame type: aluminum twin spar
 
