@@ -16,7 +16,7 @@ Equivalent Inertial Mass (EMI): 440kg from EPA test parameters Excel sheet
 
 Force Coefficient A: [29.66nt](https://www.ecfr.gov/cgi-bin/text-idx?SID=d6c28c7ae07f08ab03a0e524e3de8036&node=40:19.0.1.1.2.6&rgn=div6#se40.21.86_1529_698)
 
-Force Coefficient C: [0.0317nt/(km/hr)^2](https://www.ecfr.gov/cgi-bin/text-idx?SID=d6c28c7ae07f08ab03a0e524e3de8036&node=40:19.0.1.1.2.6&rgn=div6#se40.21.86_1529_698)
+Force Coefficient C: [0.0nt/(km/hr)^2](https://www.ecfr.gov/cgi-bin/text-idx?SID=d6c28c7ae07f08ab03a0e524e3de8036&node=40:19.0.1.1.2.6&rgn=div6#se40.21.86_1529_698)
 
 70 to 60 km/hr coastdown calibration time: [7.3-7.7 seconds](https://www.ecfr.gov/cgi-bin/text-idx?SID=d6c28c7ae07f08ab03a0e524e3de8036&node=40:19.0.1.1.2.6&rgn=div6#se40.21.86_1529_698)
 
@@ -25,3 +25,24 @@ Chassis price: [$179 from Ebay, pickup in Huron, OH](https://www.ebay.com/i/4014
 Frame Type: Double-cradle, steel
 
 # **Motor Selection and Specs**
+We selected our motor based on the torque and horsepower ratings of the bike model that uses our selected chassis (see above). Namely we wanted a minimum power of 45kW at 5000 RPM and a minimum torque of 105 N*m at 3000 RPM. We selected the brand EMRAX Innovative Motors, as this is a reputable electric motor/generator manufacturer with robust datasheets, user manuals, and ancillary motor driver/controller equipment.
+
+We selected the [EMRAX 208 Synchronous Machine](https://emrax.com/e-motors/emrax-208/#1510843023693-0e55cf66-6528) which has the following specifications:
+
+Type: Axial flux motor
+
+Casing diameter: 208mm
+
+Axial length: 85mm
+
+Stator cooling: air/combined/liquid options
+
+Peak power at 6000 RPM: 68 kW
+
+Continuous power: Up to 41 kW
+
+Peak torque: 140 N*m
+
+Continuous torque: 81 N*m
+
+Efficiency: 92-98%
