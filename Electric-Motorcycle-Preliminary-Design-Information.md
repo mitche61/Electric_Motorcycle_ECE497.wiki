@@ -46,3 +46,7 @@ Peak torque: 140 N*m
 Continuous torque: 81 N*m
 
 Efficiency: 92-98%
+
+[Datasheet](https://emrax.com/wp-content/uploads/2020/03/emrax_208_technical_data_table_graphs_5.4.pdf)
+
+[User Manual](https://emrax.com/wp-content/uploads/2020/03/manual_for_emrax_motors_version_5.4.pdf)
