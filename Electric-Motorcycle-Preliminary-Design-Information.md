@@ -23,3 +23,5 @@ Force Coefficient C: [0.0317nt/(km/hr)^2](https://www.ecfr.gov/cgi-bin/text-idx?
 Chassis price: [$179 from Ebay, pickup in Huron, OH](https://www.ebay.com/i/401467508743?chn=ps&norover=1&mkevt=1&mkrid=711-117182-37290-0&mkcid=2&itemid=401467508743&targetid=935431405413&device=c&mktype=pla&googleloc=9015640&poi=&campaignid=10876471603&mkgroupid=107964302620&rlsatarget=pla-935431405413&abcId=9300401&merchantid=131375965&gclid=CjwKCAjw5Kv7BRBSEiwAXGDElSp6F2Pi2XxCoCD6zsHZzvT8MoBsnSQkiNzMjdP0DapeDkD9mu7h4BoCgzsQAvD_BwE)
 
 Frame Type: Double-cradle, steel
+
+# **Motor Selection and Specs**
