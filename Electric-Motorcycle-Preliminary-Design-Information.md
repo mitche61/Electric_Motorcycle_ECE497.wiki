@@ -50,3 +50,10 @@ Efficiency: 92-98%
 [Datasheet](https://emrax.com/wp-content/uploads/2020/03/emrax_208_technical_data_table_graphs_5.4.pdf)
 
 [User Manual](https://emrax.com/wp-content/uploads/2020/03/manual_for_emrax_motors_version_5.4.pdf)
+
+# ** Battery Selection**
+
+Model No.:  
+
+Datasheet:
+https://www.18650batterystore.com/v/files/lg_hg2_data_sheet.pdf
