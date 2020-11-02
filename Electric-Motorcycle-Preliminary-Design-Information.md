@@ -55,7 +55,12 @@ Efficiency: 92-98%
 
 # **Battery Selection**
 
-Model No.:  
+Model No.:  Lithium Ion INR18650 HG2 3000mAh
+Capacity: 3000 mAh
+Nominal Voltage: 3.60 V
+Max Discharge Current: 20A
+Mass: 47.0g
+Dimensions (height by diameter): 65.2mm x 18.5mm
 
 Datasheet:
 https://www.18650batterystore.com/v/files/lg_hg2_data_sheet.pdf
