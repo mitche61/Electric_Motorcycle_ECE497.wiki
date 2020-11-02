@@ -53,7 +53,7 @@ Efficiency: 92-98%
 
 [User Manual](https://emrax.com/wp-content/uploads/2020/03/manual_for_emrax_motors_version_5.4.pdf)
 
-# ** Battery Selection**
+# **Battery Selection**
 
 Model No.:  
 
